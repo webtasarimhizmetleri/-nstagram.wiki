@@ -1,4 +1,4 @@
 Welcome to the -nstagram wiki!
 
-[izmir web tasarım](http://tema.biz)
+[izmir teknik servis](http://www.rainbilisim.com)
 [web tasarım](http://tema.biz/bize-ulasin.html)
